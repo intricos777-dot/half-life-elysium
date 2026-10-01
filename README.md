@@ -12,7 +12,7 @@ Fan-engine recreation project targeting the feel, structure, and atmosphere of t
 ## Layout
 - `Content/` — maps, data scripts, generated assets
 - `Source/` — engine + game modules
-- `tools/` — asset pipeline, dream engine, launcher
+- `tools/` — asset pipeline
 - `tests/` — smoke and regression tests
 - `docs/` — design notes
 
@@ -21,10 +21,9 @@ Identical casual/legend profiles to every other Elysium build (`Content/Data/Dif
 - `casual` — forgiving damage, extra ammo, fast respawns
 - `legend` — lethal enemies, scarce supplies, no mercy
 
-```bash
-python3 tools/hl1_dream.py casual   # relaxed dream run
-python3 tools/hl1_dream.py legend   # brutal dream run
-```
+
+> **Note (2026-10-01):** the dream engine and its launchers were removed
+> from this repo. The difficulty profiles below remain as data.
 
 ## Build
 TBD based on engine language choice; current prototype uses Python renderer + optional C++ backend.
