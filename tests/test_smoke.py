@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
 # Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Copyright (c) 2026 Living Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
+# Licensed under Living Sin Proprietary License (LSPL-1.0)
+# See LICENSE file for details.
 """Smoke test: game data + difficulties present.
 
 The dream launcher (tools/hl1_dream.py) was removed 2026-10-01, so the
