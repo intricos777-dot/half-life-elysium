@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Asset Index
 Generated: 2026-08-10T23:42:17.555334+00:00
 

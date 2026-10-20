@@ -1,4 +1,5 @@
 #!/usr/bin/env python3
+# Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 """Smoke test: game data + difficulties present.
 
 The dream launcher (tools/hl1_dream.py) was removed 2026-10-01, so the

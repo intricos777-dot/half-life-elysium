@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Half-Life Elysium
 
 Fan-engine recreation project targeting the feel, structure, and atmosphere of the original title, built on the Twilight Elysium engine.

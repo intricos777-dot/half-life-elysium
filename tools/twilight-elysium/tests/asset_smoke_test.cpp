@@ -1,3 +1,4 @@
+// Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work
 // Headless smoke test for the real engine modules (asset / pipeline / shader).
 // No GL context is required: GPU paths are compile-guarded and skipped.
 //

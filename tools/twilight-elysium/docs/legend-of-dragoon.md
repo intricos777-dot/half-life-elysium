@@ -1,3 +1,4 @@
+<!-- Watermark: Living_Sin (intricos777-dot) + AI agents (Hermes, Lia, opencode) - collaborative work -->
 # Legend of Dragoon on Twilight Elysium
 
 Goal: rebuild the original Legend of Dragoon experience using the Twilight Elysium engine with updated graphics and shaders, runnable on the local system and across the satalight grid.
