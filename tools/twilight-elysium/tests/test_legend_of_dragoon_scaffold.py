@@ -10,7 +10,7 @@ class TestTwilightElysiumDragoonScaffold(unittest.TestCase):
     def test_cmake_builds(self):
         result = subprocess.run(
             ["cmake", "--build", "build", "-j1"],
-            cwd="/home/sin/Projects/twilight-elysium",
+            cwd="/home/livings/Projects/twilight-elysium",
             capture_output=True,
             text=True,
         )
@@ -18,14 +18,14 @@ class TestTwilightElysiumDragoonScaffold(unittest.TestCase):
 
     def test_te_test_binary_runs(self):
         result = subprocess.run(
-            ["/home/sin/Projects/twilight-elysium/build/te-test"],
+            ["/home/livings/Projects/twilight-elysium/build/te-test"],
             capture_output=True,
             text=True,
         )
         self.assertEqual(result.returncode, 0, msg=result.stderr)
 
     def test_new_headers_exist(self):
-        root = Path("/home/sin/Projects/twilight-elysium/src")
+        root = Path("/home/livings/Projects/twilight-elysium/src")
         required = [
             "game/legend_of_dragoon/character/character.h",
             "game/legend_of_dragoon/combat/combat.h",
@@ -40,7 +40,7 @@ class TestTwilightElysiumDragoonScaffold(unittest.TestCase):
             self.assertTrue((root / rel).exists(), msg=f"missing {rel}")
 
     def test_no_external_ai_provider_refs(self):
-        root = Path("/home/sin/Projects/twilight-elysium/src")
+        root = Path("/home/livings/Projects/twilight-elysium/src")
         bad = ["openai", "firecrawl", "fal ", "elevenlabs", "minimax", "xai", "mistral", "gemini", "replit", "cohere", "anthropic"]
         for path in root.rglob("*"):
             if path.suffix.lower() in {".cpp", ".h", ".hpp", ".inl"}:
