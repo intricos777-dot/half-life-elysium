@@ -1,0 +1,13 @@
+{
+  "game": "half-life-elysium",
+  "assets": {
+    "characters": "/home/sin/Projects/half-life-elysium/characters",
+    "worlds": "/home/sin/Projects/half-life-elysium/worlds",
+    "npcs": "/home/sin/Projects/half-life-elysium/npcs",
+    "quests": "/home/sin/Projects/half-life-elysium/quests",
+    "screens": "/home/sin/Projects/half-life-elysium/screens"
+  },
+  "models": [],
+  "textures": [],
+  "levels": []
+}
