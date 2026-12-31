@@ -1,0 +1,10 @@
+{
+  "game": "Half-Life",
+  "quests": [
+    { "id": "inbound", "title": "Black Mesa Inbound", "type": "story", "world": "black_mesa_inbound", "description": "Gordon Freeman arrives at Black Mesa. The resonance cascade occurs.", "objectives": ["Arrive at Black Mesa", "Reach the test chamber", "Survive the resonance cascade"], "rewards": ["HEV Suit"], "npcs": ["barney_calhoun", "scientist"], "boss": null },
+    { "id": "unforeseen_consequences", "title": "Unforeseen Consequences", "type": "story", "world": "test_chamber", "description": "The resonance cascade has opened a portal to Xen. Black Mesa is overrun.", "objectives": ["Escape the test chamber", "Navigate through Black Mesa", "Reach the surface"], "rewards": ["Crowbar"], "npcs": ["scientist", "gman"], "boss": null },
+    { "id": "surface_tension", "title": "Surface Tension", "type": "combat", "world": "surface_tension", "description": "The surface is a warzone. HECU Marines hunt survivors.", "objectives": ["Navigate surface", "Avoid HECU", "Reach Lambda Complex"], "rewards": ["RPG", "Crossbow"], "npcs": [], "boss": null },
+    { "id": "lambda_core", "title": "Lambda Core", "type": "story", "world": "lambda_core", "description": "The Lambda Complex. The teleportation facility. Last hope for escape.", "objectives": ["Reach Lambda Core", "Activate teleporter", "Escape to Xen"], "rewards": ["Tau Cannon", "Gluon Gun"], "npcs": ["scientist", "barney_calhoun"], "boss": null },
+    { "id": "xen_finale", "title": "Xen", "type": "final", "world": "xen", "description": "The borderworld. Defeat the Nihilanth and escape.", "objectives": ["Navigate Xen", "Defeat Gargantua", "Defeat Nihilanth", "Escape with G-Man"], "rewards": ["Freedom", "G-Man Offer"], "npcs": ["vortigaunt", "gman"], "boss": "nihilanth" }
+  ]
+}

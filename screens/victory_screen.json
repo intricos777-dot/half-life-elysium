@@ -1,0 +1,26 @@
+{
+  "type": "victory",
+  "title": "VICTORY",
+  "subtitle": "You have completed HALF-LIFE",
+  "background_color": [
+    20,
+    20,
+    30
+  ],
+  "accent_color": [
+    255,
+    100,
+    0
+  ],
+  "message": "The world has been saved. Thank you for playing.",
+  "credits": [
+    "Twilight Elysium Engine",
+    "HALF-LIFE Development Team",
+    "AI NPC System: 13,500 reactive characters",
+    "World Generation: Procedural + Hand-crafted",
+    "Special Thanks: You, the player"
+  ],
+  "music": "victory_theme",
+  "animation": "fade_in",
+  "duration_ms": 5000
+}

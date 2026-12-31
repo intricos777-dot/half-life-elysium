@@ -1,0 +1,19 @@
+{
+  "game": "Half-Life",
+  "engine": "Twilight Elysium",
+  "characters": [
+    {"id": "gordon_freeman", "name": "Gordon Freeman", "type": "player", "height": 1.8, "width": 0.4, "depth": 0.25, "model_type": "NPC_GORDON_FREEMAN", "era": "HL1", "weapon": "crowbar", "health": 100},
+    {"id": "barney_calhoun", "name": "Barney Calhoun", "type": "npc", "height": 1.75, "width": 0.45, "depth": 0.3, "model_type": "NPC_BARNEY_CALHOUN", "era": "HL1", "weapon": "glock", "health": 80},
+    {"id": "scientist", "name": "Dr. Kleiner", "type": "npc", "height": 1.7, "width": 0.4, "depth": 0.25, "model_type": "NPC_SCIENTIST", "era": "HL1", "weapon": "none", "health": 50},
+    {"id": "vortigaunt", "name": "Vortigaunt", "type": "ally", "height": 2.2, "width": 0.8, "depth": 0.6, "model_type": "NPC_VORTIGAUNT", "era": "HL1", "weapon": "energy", "health": 120},
+    {"id": "gman", "name": "The G-Man", "type": "npc", "height": 1.85, "width": 0.4, "depth": 0.25, "model_type": "NPC_GMAN", "era": "HL1", "weapon": "none", "health": 999},
+    {"id": "hecu_marine", "name": "HECU Marine", "type": "enemy", "height": 1.8, "width": 0.5, "depth": 0.4, "model_type": "MONSTER_HECU_MARINE", "era": "HL1", "weapon": "mp5", "health": 100},
+    {"id": "assassin", "name": "Black Ops Assassin", "type": "enemy", "height": 1.8, "width": 0.45, "depth": 0.35, "model_type": "MONSTER_ASSASSIN", "era": "HL1", "weapon": "glock", "health": 60},
+    {"id": "headcrab", "name": "Headcrab", "type": "enemy", "height": 0.6, "width": 0.5, "depth": 0.5, "model_type": "MONSTER_HEADCRAB", "era": "HL1", "weapon": "none", "health": 10},
+    {"id": "barnacle", "name": "Barnacle", "type": "enemy", "height": 1.0, "width": 0.3, "depth": 0.3, "model_type": "MONSTER_BARNACLE", "era": "HL1", "weapon": "none", "health": 20},
+    {"id": "hound_eye", "name": "Houndeye", "type": "enemy", "height": 1.5, "width": 0.8, "depth": 0.8, "model_type": "MONSTER_HOUND_EYE", "era": "HL1", "weapon": "sonic", "health": 40},
+    {"id": "ichthyosaur", "name": "Ichthyosaur", "type": "enemy", "height": 4.0, "width": 3.0, "depth": 8.0, "model_type": "MONSTER_ICHTHYOSAUR", "era": "HL1", "weapon": "none", "health": 200},
+    {"id": "gargantua", "name": "Gargantua", "type": "boss", "height": 8.0, "width": 5.0, "depth": 5.0, "model_type": "MONSTER_GARGANTUA", "era": "HL1", "weapon": "flame", "health": 1000},
+    {"id": "nihilanth", "name": "Nihilanth", "type": "boss", "height": 6.0, "width": 4.0, "depth": 4.0, "model_type": "MONSTER_NIHILANTH", "era": "HL1", "weapon": "teleport", "health": 5000}
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "game": "Half-Life",
+  "engine": "Twilight Elysium",
+  "worlds": [
+    {
+      "id": "black_mesa_inbound",
+      "name": "Black Mesa Inbound",
+      "type": "facility",
+      "mood": "industrial",
+      "description": "The tram ride into Black Mesa Research Facility. Gordon Freeman arrives for his scheduled test.",
+      "npcs": ["barney_calhoun", "scientist"],
+      "monsters": ["headcrab"],
+      "items": ["crowbar", "first_aid_kit"],
+      "structures": ["tram", "silo"],
+      "sky": [40, 40, 60],
+      "ground": [80, 80, 90],
+      "fog": 80
+    },
+    {
+      "id": "test_chamber",
+      "name": "Test Chamber",
+      "type": "laboratory",
+      "mood": "sterile",
+      "description": "The anomalous materials test chamber where the resonance cascade occurs.",
+      "npcs": ["scientist", "gman"],
+      "monsters": [],
+      "items": ["hev_charger"],
+      "structures": ["test_chamber", "resonance_cascade"],
+      "sky": [20, 20, 40],
+      "ground": [100, 100, 110],
+      "fog": 40
+    },
+    {
+      "id": "lambda_core",
+      "name": "Lambda Core",
+      "type": "facility",
+      "mood": "high_tech",
+      "description": "The Lambda Complex teleportation facility. The last hope for escaping Xen.",
+      "npcs": ["scientist", "barney_calhoun"],
+      "monsters": ["hecu_marine", "assassin"],
+      "items": ["tau_cannon", "gluon_gun"],
+      "structures": ["lambda_teleporter"],
+      "sky": [30, 30, 50],
+      "ground": [70, 70, 80],
+      "fog": 60
+    },
+    {
+      "id": "xen",
+      "name": "Xen",
+      "type": "borderworld",
+      "mood": "alien",
+      "description": "The borderworld. The Nihilanth's domain. Gordon must defeat the alien leader.",
+      "npcs": ["vortigaunt", "gman"],
+      "monsters": ["headcrab", "ichthyosaur", "gargantua", "nihilanth"],
+      "items": [],
+      "structures": [],
+      "sky": [100, 0, 100],
+      "ground": [0, 100, 0],
+      "fog": 100
+    },
+    {
+      "id": "surface_tension",
+      "name": "Surface Tension",
+      "type": "combat_zone",
+      "mood": "military",
+      "description": "The surface of Black Mesa. HECU Marines are hunting survivors.",
+      "npcs": [],
+      "monsters": ["hecu_marine", "assassin"],
+      "items": ["rpg", "crossbow", "mp5"],
+      "structures": ["silo"],
+      "sky": [80, 80, 100],
+      "ground": [60, 60, 70],
+      "fog": 70
+    }
+  ]
+}

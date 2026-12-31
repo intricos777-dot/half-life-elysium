@@ -1,0 +1,16 @@
+{
+  "game": "Half-Life",
+  "npcs": [
+    { "id": "gordon_freeman", "name": "Gordon Freeman", "role": "protagonist", "faction": "resistance", "voice": "silent", "health": 100, "weapons": ["crowbar", "mp5", "shotgun", "rpg", "tau_cannon", "gluon_gun"] },
+    { "id": "barney_calhoun", "name": "Barney Calhoun", "role": "ally", "faction": "resistance", "voice": "friendly", "health": 100, "weapons": ["mp5", "shotgun"] },
+    { "id": "scientist", "name": "Scientist", "role": "support", "faction": "civilian", "voice": "intellectual", "health": 50, "weapons": [] },
+    { "id": "gman", "name": "G-Man", "role": "mysterious", "faction": "unknown", "voice": "cryptic", "health": 999, "weapons": [] },
+    { "id": "vortigaunt", "name": "Vortigaunt", "role": "ally", "faction": "xen", "voice": "alien", "health": 80, "weapons": ["vortigaunt_beam"] },
+    { "id": "headcrab", "name": "Headcrab", "role": "enemy", "faction": "xen", "voice": "creature", "health": 10, "weapons": ["leap"] },
+    { "id": "hecu_marine", "name": "HECU Marine", "role": "enemy", "faction": "military", "voice": "military", "health": 100, "weapons": ["mp5", "shotgun", "grenade"] },
+    { "id": "assassin", "name": "Black Ops Assassin", "role": "enemy", "faction": "military", "voice": "silent", "health": 120, "weapons": ["glock", "knife"] },
+    { "id": "ichthyosaur", "name": "Ichthyosaur", "role": "enemy", "faction": "xen", "voice": "creature", "health": 200, "weapons": ["bite"] },
+    { "id": "gargantua", "name": "Gargantua", "role": "boss", "faction": "xen", "voice": "creature", "health": 1000, "weapons": ["fire"] },
+    { "id": "nihilanth", "name": "Nihilanth", "role": "boss", "faction": "xen", "voice": "telepathic", "health": 2000, "weapons": ["telepathy", "energy_beam"] }
+  ]
+}

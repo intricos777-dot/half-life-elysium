@@ -1,0 +1,26 @@
+{
+  "type": "intro",
+  "title": "HALF-LIFE",
+  "subtitle": "Elysium Edition",
+  "background_color": [
+    20,
+    20,
+    30
+  ],
+  "accent_color": [
+    255,
+    100,
+    0
+  ],
+  "menu_options": [
+    "New Game",
+    "Continue",
+    "Options",
+    "Quit"
+  ],
+  "version": "1.0.0-alpha",
+  "copyright": "\u00a9 2026 Twilight Elysium - HALF-LIFE",
+  "music": "intro_theme",
+  "animation": "fade_in",
+  "duration_ms": 3000
+}
