@@ -14,7 +14,7 @@
 using namespace te;
 
 #ifndef TE_SHADER_DIR
-#define TE_SHADER_DIR "/home/livings/Projects/games/twilight-elysium/assets/shaders"
+#define TE_SHADER_DIR "/home/sin/Projects/games/twilight-elysium/assets/shaders"
 #endif
 
 static int g_failures = 0;
